@@ -1,0 +1,3 @@
+name: gpu-rig
+version: "1.0"
+description: "Read-only rig telemetry for the desktop status bar: which model is resident in GPU memory (nInfer/Basalt engines) plus per-GPU utilisation and VRAM from nvidia-smi on the host."
